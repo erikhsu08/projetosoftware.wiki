@@ -1,1 +1,0 @@
-Wiki da Disciplina de Projeto de Software
