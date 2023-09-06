@@ -1,1 +1,9 @@
-Welcome to the projetosoftware wiki!
+# Minicurrículo Erik
+
+
+
+
+
+
+
+# Minicurrículo Thiago
