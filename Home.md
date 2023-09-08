@@ -1,6 +1,6 @@
 # Minicurrículo Erik
-## Nome: Erik Samuel Viana Hsu
-### Objetivos: tstestetsetes
+Nome: Erik Hsu
+Objetivos: testsetestes
 
 
 # Minicurrículo Thiago
