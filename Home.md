@@ -22,7 +22,7 @@ Sou um estudante de Ciência da Computação na Universidade Presbiteriana Macke
 ### **Objetivos:**
 Busco opurtunidades em qualquer área relacionada a desenvolvimento de software.
 ### **Resumo:** 
-Tenho 21 anos e estou no Quarto semestre do curso de Ciência da Computação na Universidade Presbiteriana Mackenzie, comprometido a me desenvolver como pessoa e aprimorar minhas habilidades de programação a cada dia.
+Tenho 21 anos e estou no quarto semestre do curso de Ciência da Computação na Universidade Presbiteriana Mackenzie, comprometido a me desenvolver como pessoa e aprimorar minhas habilidades de programação a cada dia.
 ### **Hobbies:**
   * Prática de esportes(Futebol, Boxe, Corrida)
   * Acompanhar o cenário competitivo de esportes(Futebol, Futebol Americano, automobilismo e Basquete principalmente)
