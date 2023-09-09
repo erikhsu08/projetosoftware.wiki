@@ -28,6 +28,7 @@ Tenho 21 anos e estou no quarto semestre do curso de Ciência da Computação na
   * Acompanhar o cenário competitivo de esportes(Futebol, futebol americano, automobilismo e basquete principalmente)
   * Tocar guitarra
   * Jogar Xadrez
+  * Video-games
 
 ### **Idiomas:** 
 * Português (fluente/nativo) 
