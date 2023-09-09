@@ -9,6 +9,7 @@ Sou um estudante de Ciência da Computação na Universidade Presbiteriana Macke
   * Assistir jogos de futebol, basquete e beisebol
   * Pesca esportiva
   * Assistir séries
+  * Jogar Xadrez e Poker 
 
 ### **Idiomas:** 
 * Português (fluente/nativo) 
