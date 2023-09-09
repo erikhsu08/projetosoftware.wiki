@@ -17,9 +17,20 @@ Sou um estudante de Ciência da Computação na Universidade Presbiteriana Macke
 
 ***
 
-
-
 # Minicurrículo Thiago
+### **Nome:** Thiago Toma
+### **Objetivos:**
+Busco opurtunidades em qualquer área relacionada a desenvolvimento de software.
+### **Resumo:** 
+Tenho 21 anos e estou no Quarto semestre do curso de Ciência da Computação na Universidade Presbiteriana Mackenzie, comprometido a me desenvolver como pessoa e aprimorar minhas habilidades de programação a cada dia.
+### **Hobbies:**
+  * Prática de esportes(Futebol, Boxe, Corrida)
+  * Acompanhar o cenário competitivo de esportes(Futebol, Futebol Americano, automobilismo e Basquete principalmente)
+  * Tocar guitarra
+  * Jogar Xadrez
 
+### **Idiomas:** 
+* Português (fluente/nativo) 
+* Inglês (fluente) 
 
 # Proposta de tema de projeto
