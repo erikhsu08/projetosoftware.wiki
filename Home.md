@@ -25,7 +25,7 @@ Busco opurtunidades em qualquer área relacionada a desenvolvimento de software.
 Tenho 21 anos e estou no quarto semestre do curso de Ciência da Computação na Universidade Presbiteriana Mackenzie, comprometido a me desenvolver como pessoa e aprimorar minhas habilidades de programação a cada dia.
 ### **Hobbies:**
   * Prática de esportes(Futebol, Boxe, Corrida)
-  * Acompanhar o cenário competitivo de esportes(Futebol, Futebol Americano, automobilismo e Basquete principalmente)
+  * Acompanhar o cenário competitivo de esportes(Futebol, futebol americano, automobilismo e basquete principalmente)
   * Tocar guitarra
   * Jogar Xadrez
 
