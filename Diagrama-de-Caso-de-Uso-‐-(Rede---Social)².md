@@ -1,1 +1,1 @@
-![](https://github.com/erikhsu08/projetosoftware/blob/aae63dcf6396e02504d6ed89e37a53374ffe97ec/Diagrama%201.drawio.png)
+![](https://github.com/erikhsu08/projetosoftware/blob/main/Diagrama%20Rede%2BSocial.drawio.png)
