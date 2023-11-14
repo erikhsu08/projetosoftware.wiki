@@ -5,4 +5,4 @@
 
 # Diagrama de Sequência Detalhado - Candidatar-se a Campanha
 ### Autor: Thiago Toma
-![Diagrama sequencia afiliar-se](https://github.com/erikhsu08/projetosoftware/blob/main/Diagrama%20de%20sequencia%20Thiago.drawio.png)
+![Diagrama sequencia afiliar-se](https://github.com/erikhsu08/projetosoftware/blob/f8efc7ff7279dea13b75e0aec2399dc127bae522/Diagrama%20de%20sequencia.drawio.png)
