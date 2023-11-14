@@ -4,5 +4,5 @@
 
 
 # Diagrama de Sequência - Afiliar-se
-Autor: Thiago Toma
+### Autor: Thiago Toma
 ![Diagrama Sequencia Afiliar-se](https://github.com/erikhsu08/projetosoftware/blob/main/Diagrama%20de%20sequencia%20inicial%20afiliar-se.jpg)
