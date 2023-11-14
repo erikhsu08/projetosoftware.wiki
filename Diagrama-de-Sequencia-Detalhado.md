@@ -1,8 +1,8 @@
 # Diagrama de Sequência Detalhado - Publicar Vagas
-Autor - Erik Hsu
+Autor: Erik Hsu
 ![Diagrama Sequencia Publicar Vagas drawio](https://github.com/erikhsu08/projetosoftware/blob/main/Diagrama%20Sequencia%20Detalhado.drawio%20v1.png)
 
 
 # Diagrama de Sequência Detalhado - Afiliar-se
-Autor - Thiago Toma
+Autor: Thiago Toma
 ![Diagrama sequencia afiliar-se](https://github.com/erikhsu08/projetosoftware/blob/main/Diagrama%20de%20sequencia%20Thiago.drawio.png)
