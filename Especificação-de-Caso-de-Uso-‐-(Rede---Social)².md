@@ -1,1 +1,1 @@
-[Especificação Caso de Uso (Rede+Social)² 5.0.pdf](https://github.com/erikhsu08/projetosoftware/blob/e4c4a0a29a4662663c604701b04861fe68b35626/Especifica%C3%A7%C3%A3o%20Caso%20de%20Uso%20(Rede%2BSocial)%C2%B2.pdf)
+[Especificação Caso de Uso (Rede+Social)² 5.0.pdf](https://github.com/erikhsu08/projetosoftware/blob/main/Especifica%C3%A7%C3%A3o%20Caso%20de%20Uso%20(Rede%2BSocial)%C2%B2%20(1).pdf)
