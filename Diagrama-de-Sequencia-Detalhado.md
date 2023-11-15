@@ -1,6 +1,6 @@
 # Diagrama de Sequência Detalhado - Publicar Vagas
 ### Autor: Erik Hsu
-![Diagrama Sequencia Publicar Vagas drawio](https://github.com/erikhsu08/projetosoftware/blob/main/Diagrama%20Sequencia%20Detalhado.drawio%20v1.png)
+![Diagrama Sequencia Publicar Vagas drawio](https://github.com/erikhsu08/projetosoftware/blob/main/Diagrama%20Sequencia%20Detalhado%20Completo.drawio.png)
 
 
 # Diagrama de Sequência Detalhado - Candidatar-se a Campanha
