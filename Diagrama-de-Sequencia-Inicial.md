@@ -1,6 +1,6 @@
-# Diagrama de Sequência - Publicar Vagas
+# Diagrama de Sequência - Criar Campanha
 ### Autor: Erik Hsu
-![Diagrama Sequencia Publicar vagas](https://github.com/erikhsu08/projetosoftware/blob/main/Diagrama%20Sequencia%20Publicar%20Vagas.drawio%20(1)%20novo.png)
+![Diagrama Sequencia Publicar vagas](https://github.com/erikhsu08/projetosoftware/blob/main/Diagrama%20Sequencia%20Publicar%20Vagas%20inicial.drawio.png)
 
 
 # Diagrama de Sequência - Candidatar-se a Campanha
